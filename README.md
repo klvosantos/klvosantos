@@ -67,11 +67,11 @@ Here are some ideas to get you started:
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A Guide to AskUserQuestionTool in Spring AI](https://feeds.feedblitz.com/~/976106042/0/baeldung)
 - [Java Weekly, Issue 674](https://feeds.feedblitz.com/~/976075757/0/baeldung)
 - [Share Consumer Support in Spring Boot for Apache Kafka](https://feeds.feedblitz.com/~/975095336/0/baeldung)
 - [Java Weekly, Issue 673](https://feeds.feedblitz.com/~/974394263/0/baeldung)
 - [Guide to Palantir Code Formatter](https://feeds.feedblitz.com/~/974043803/0/baeldung)
-- [Intro to Tool Calling in Spring AI 2.0](https://feeds.feedblitz.com/~/973901774/0/baeldung)
 <!-- BLOG-POST-LIST:END -->
 
 
