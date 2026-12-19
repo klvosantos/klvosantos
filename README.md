@@ -67,11 +67,11 @@ Here are some ideas to get you started:
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Intro to Koog Integration for Spring AI](https://feeds.feedblitz.com/~/977321825/0/baeldung)
+- [Exploring Spring AI Agent](https://feeds.feedblitz.com/~/977321828/0/baeldung)
 - [Java Weekly, Issue 675](https://feeds.feedblitz.com/~/976632608/0/baeldung)
 - [A Guide to AskUserQuestionTool in Spring AI](https://feeds.feedblitz.com/~/976106042/0/baeldung)
 - [Java Weekly, Issue 674](https://feeds.feedblitz.com/~/976075757/0/baeldung)
-- [Share Consumer Support in Spring Boot for Apache Kafka](https://feeds.feedblitz.com/~/975095336/0/baeldung)
-- [Java Weekly, Issue 673](https://feeds.feedblitz.com/~/974394263/0/baeldung)
 <!-- BLOG-POST-LIST:END -->
 
 
