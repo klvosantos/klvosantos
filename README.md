@@ -67,11 +67,11 @@ Here are some ideas to get you started:
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Java Weekly, Issue 677](https://feeds.feedblitz.com/~/978039485/0/baeldung)
 - [What’s New in Quarkus 4](https://feeds.feedblitz.com/~/977874146/0/baeldung)
 - [A Guide to TodoWriteTool in Spring AI](https://feeds.feedblitz.com/~/977363855/0/baeldung)
 - [Java Weekly, Issue 676](https://feeds.feedblitz.com/~/977334029/0/baeldung)
 - [Intro to Koog Integration for Spring AI](https://feeds.feedblitz.com/~/977321825/0/baeldung)
-- [Exploring Spring AI Agent](https://feeds.feedblitz.com/~/977321828/0/baeldung)
 <!-- BLOG-POST-LIST:END -->
 
 
